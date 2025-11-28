@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro - Saúde e Bem-Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Promovendo Saúde e Bem-Estar</h1>
+        <p>Crie sua conta e comece sua jornada.</p>
+    </header>
+
+    <main id="auth-main">
+        <div id="login-details">
+            <h2>Novo Cadastro</h2>
+            <form id="form-cadastro">
+                <label for="new-name">Nome Completo:</label>
+                <input type="text" id="new-name" required placeholder="Seu nome">
+                
+                <label for="new-email">Email (será seu login):</label>
+                <input type="text" id="new-email" required placeholder="exemplo@email.com">
+                
+                <label for="new-password">Crie uma Senha:</label>
+                <input type="password" id="new-password" required placeholder="******">
+                
+                <button type="submit">Cadastrar</button>
+            </form>
+            
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="index.html">Já tenho conta. Fazer Login.</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Projeto Acadêmico - UNIALFA | Engenharia de Software</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

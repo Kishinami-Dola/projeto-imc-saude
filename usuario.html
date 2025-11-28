@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Usuário - Saúde e Bem-Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Promovendo Saúde e Bem-Estar </h1>
+        <p>Sua ferramenta de autogestão de fitness</p>
+    </header>
+
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+                <p style="margin: 0;">Bem-vindo, <strong id="current-user-name">Usuário!</strong></p>
+                <small style="color: #666;">Perfil: Paciente/Aluno</small>
+            </div>
+            <button onclick="window.location.href='index.html';" class="profile-select-btn"
+                style="background-color: #DC3545; box-shadow: 0 4px #A12733; margin: 0;">Sair</button>
+        </div>
+
+        <section id="status-evolucao" class="resultado"
+            style="background-color: #fff3cd; border-color: #ffecb5; display: none;">
+            <h3 style="color: #856404; margin-top: 0;">📈 Minha Evolução</h3>
+            <div style="display: flex; justify-content: space-around; text-align: center;">
+                <div>
+                    <p><strong>Início</strong></p>
+                    <p>Peso: <span id="start-weight">--</span> kg</p>
+                    <p>IMC: <span id="start-imc">--</span></p>
+                </div>
+                <div style="border-left: 1px solid #ccc;"></div>
+                <div>
+                    <p><strong>Atual</strong></p>
+                    <p>Peso: <span id="current-weight-display">--</span> kg</p>
+                    <p>IMC: <span id="current-imc-display">--</span></p>
+                </div>
+            </div>
+        </section>
+
+        <h2>1. Meu Objetivo e Dados Atuais</h2>
+
+        <div style="margin-bottom: 20px;">
+            <label for="objetivo-select">Qual é o seu foco principal?</label>
+            <select id="objetivo-select">
+                <option value="manter">Manter Peso e Saúde (Manutenção)</option>
+                <option value="perder">Perder Peso (Emagrecimento)</option>
+                <option value="ganhar">Ganhar Massa Muscular (Hipertrofia)</option>
+            </select>
+        </div>
+
+        <form id="form-imc">
+            <label for="peso">Peso Atual (kg):</label>
+            <input type="number" id="peso" required min="1" placeholder="Atualize seu peso aqui...">
+
+            <label for="altura">Altura (m):</label>
+            <input type="number" id="altura" step="0.01" required min="0.5">
+
+            <button type="submit">Atualizar IMC e Gerar Recomendações</button>
+        </form>
+
+        <div id="resultado-imc" class="resultado" style="display: none;"></div>
+
+        <section id="sugestao-dieta" class="resultado"
+            style="border-color: #28A745; background-color: #e8f5e9; display: none;">
+        </section>
+
+        <section id="sugestao-rotina" style="display: none;">
+            <h2>2. Selecione o Ambiente para Treino</h2>
+            <div class="opcoes-exercicio">
+                <button id="btn-casa">Exercícios em Casa</button>
+                <button id="btn-academia">Exercícios na Academia</button>
+            </div>
+            <div id="rotina-exibida" class="resultado">
+                <p>Selecione uma opção acima para ver os exercícios.</p>
+            </div>
+        </section>
+
+        <section id="share-section" style="text-align: center; display: none;">
+            <button id="btn-compartilhar" style="background-color: #17a2b8; box-shadow: 0 4px #117a8b; width: 100%;">
+                📤 Compartilhar Relatório com Profissional
+            </button>
+        </section>
+
+    </main>
+
+    <section id="chat-section" style="border-top: 3px solid #007BFF; padding-top: 20px;">
+        <h2>💬 Fale com seu Profissional</h2>
+        <p>Tire dúvidas sobre seu treino ou dieta.</p>
+
+        <div id="chat-history" class="chat-container">
+            <p style="text-align: center; color: #999; margin-top: 100px;">Nenhuma mensagem ainda.</p>
+        </div>
+
+        <form id="form-chat-user" class="chat-input-area">
+            <input type="text" id="user-msg-input" placeholder="Digite sua dúvida ou sugestão..." required
+                autocomplete="off">
+            <button type="submit">Enviar ➤</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Projeto Acadêmico - UNIALFA | Engenharia de Software</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

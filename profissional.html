@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Profissional - Saúde e Bem-Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Promovendo Saúde e Bem-Estar</h1>
+        <p>Central de Prescrição e Monitoramento</p>
+    </header>
+
+    <main>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <div>
+                <p style="margin: 0;">Bem-vindo(a), <strong id="current-doctor-name">Profissional</strong></p>
+                <small style="color: #666;">Acesso: Médico/Personal</small>
+            </div>
+            <button onclick="window.location.href='index.html';" class="profile-select-btn"
+                style="background-color: #DC3545; box-shadow: 0 4px #A12733; margin: 0;">Sair</button>
+        </div>
+
+        <h2>Gestão de Pacientes</h2>
+
+        <div style="display: flex; gap: 20px; flex-wrap: wrap;">
+
+            <div style="flex: 1; min-width: 250px;">
+                <section>
+                    <h3 style="font-size: 1.2em; color: #343A40;">Selecione um Aluno:</h3>
+                    <div id="patient-list">
+                        <p>Carregando...</p>
+                    </div>
+                </section>
+            </div>
+
+            <div style="flex: 2; min-width: 300px;">
+                <div id="patient-report" class="resultado" style="display: none; border-color: #007BFF; margin-top: 0;">
+                    <div id="report-header"
+                        style="border-bottom: 1px solid #ccc; padding-bottom: 10px; margin-bottom: 20px;">
+                    </div>
+
+                    <form id="form-prescricao">
+                        <label for="edit-diet" style="color: #28A745;">🥗 Prescrição Nutricional (Dieta):</label>
+                        <textarea id="edit-diet" rows="5"
+                            style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-family: sans-serif;"></textarea>
+
+                        <label for="edit-workout" style="color: #007BFF; margin-top: 15px;">💪 Prescrição de Treino
+                            (Rotina):</label>
+                        <textarea id="edit-workout" rows="5"
+                            style="width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #ccc; font-family: sans-serif;"></textarea>
+
+                        <button type="submit" style="width: 100%; margin-top: 20px;">💾 Salvar Alterações no
+                            Prontuário</button>
+                    </form>
+
+                    <hr style="margin: 30px 0;">
+
+                    <h3 style="color: #007BFF;">💬 Chat com o Aluno</h3>
+                    <div id="doc-chat-history" class="chat-container" style="height: 200px;">
+                    </div>
+
+                    <form id="form-chat-doc" class="chat-input-area">
+                        <input type="text" id="doc-msg-input" placeholder="Responder ao aluno..." required
+                            autocomplete="off">
+                        <button type="submit" style="background-color: #007BFF;">Enviar</button>
+                    </form>
+
+                </div>
+
+                <div id="empty-state" class="resultado" style="text-align: center; color: #666;">
+                    <p>← Selecione um aluno ao lado para visualizar o histórico e editar a rotina.</p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Projeto Acadêmico - UNIALFA | Engenharia de Software</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

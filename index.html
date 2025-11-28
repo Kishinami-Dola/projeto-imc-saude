@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Saúde e Bem-Estar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Promovendo Saúde e Bem-Estar </h1>
+        <p>Acesse sua plataforma de autogestão de fitness</p>
+    </header>
+
+    <main id="auth-main">
+        <div id="login-details">
+            <h2>Acesso à Plataforma</h2>
+            <form id="form-login">
+                
+                <label for="profile-select">Tipo de Acesso:</label>
+                <select id="profile-select" required>
+                    <option value="user">Usuário (Paciente/Aluno)</option>
+                    <option value="doctor">Profissional (Doutor/Professor)</option>
+                </select>
+                
+                <label for="username">Usuário/Email:</label>
+                <input type="text" id="username" placeholder="Use: aluno ou dr" required>
+                
+                <label for="password">Senha:</label>
+                <input type="password" id="password" placeholder="Use: 123 ou 456" required>
+                
+                <button type="submit">Entrar</button>
+            </form>
+            <p style="text-align: center; margin-top: 15px;">
+                <a href="cadastro.html" id="link-cadastro">Não tem conta? Cadastre-se.</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Projeto Acadêmico - UNIALFA | Engenharia de Software</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

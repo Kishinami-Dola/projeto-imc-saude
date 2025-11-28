@@ -1,0 +1,341 @@
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: #F8F9FA; 
+    color: #343A40; 
+    text-align: center;
+    transition: background-color 0.5s ease;
+}
+
+header {
+    background: #007BFF; 
+    color: white;
+    padding: 35px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+    border-radius: 0 0 25px 25px; 
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+header p {
+    color: #CCE5FF; 
+}
+
+main {
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 35px;
+    background: #FFFFFF; 
+    
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.15); 
+    border-radius: 20px; 
+    
+    animation: fadeIn 1s ease-out;
+}
+
+/* Animação  fade in estilisação */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+section {
+    margin-bottom: 30px;
+    padding-bottom: 30px;
+    border-bottom: 1px solid #E9ECEF; 
+}
+
+h2 {
+    color: #007BFF; 
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+/* ---------------------------------------------------------------- */
+/* ESTILO DO CARD DE LOGIN/CADASTRO (index.html e cadastro.html) */
+/* ---------------------------------------------------------------- */
+#auth-main {
+    /* Garante que o main centralize apenas o cartão e não ocupe toda a largura */
+    padding: 0; 
+    box-shadow: none; 
+    background: none; 
+    max-width: none; 
+}
+
+#login-details {
+    /* Estilo do cartão centralizado e flutuante */
+    background: #FFFFFF;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 123, 255, 0.2); 
+    width: 100%;
+    max-width: 400px; 
+    text-align: left;
+    margin: 40px auto; 
+    animation: slideIn 0.5s ease-out;
+}
+
+#login-details h2 {
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #E9ECEF;
+    padding-bottom: 10px;
+}
+
+/* ------------------------------------------------------------------ */
+/* ESTILO GERAL DE FORMULÁRIO (Usado em Login, Cadastro e Calculadora) */
+/* ------------------------------------------------------------------ */
+form label {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #343A40; 
+    font-weight: bold;
+}
+
+form input[type="number"], 
+form input[type="text"], 
+form input[type="email"], 
+form input[type="password"],
+form select {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #CED4DA; 
+    background-color: #F8F9FA; 
+    color: #343A40;
+    box-sizing: border-box;
+    border-radius: 8px; 
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+form input:focus, form select:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.3);
+    outline: none; 
+}
+
+/* -----------------------------------------*/
+/* ESTILO DOS BOTÕES (Hierarquia de Ação) */
+/* ----------------------------------------- */
+
+/* Botão de Ação Principal (Cálculo/Gerar Rotina) */
+button {
+    background: #28A745; 
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 1.05em;
+    font-weight: bold;
+    margin-top: 25px;
+    border-radius: 30px; 
+    box-shadow: 0 4px #1E7E34; 
+    transition: all 0.2s ease-in-out; 
+}
+
+button:hover {
+    background: #1E7E34; 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px #155724; 
+}
+
+/* Botão de Login  */
+#form-login button[type="submit"], #form-cadastro button[type="submit"] {
+    width: 100%;
+    margin-top: 20px;
+    background: #007BFF; 
+    box-shadow: 0 4px #0056B3;
+    border-radius: 10px;
+}
+#form-login button[type="submit"]:hover, #form-cadastro button[type="submit"]:hover {
+    background: #0056B3;
+    box-shadow: 0 6px #004085;
+}
+
+/* Botão de Logout (Alerta) */
+.profile-select-btn {
+    padding: 8px 15px;
+    margin: 0;
+    font-size: 0.9em;
+    border-radius: 6px;
+    background-color: #DC3545 !important;
+    box-shadow: 0 4px #A12733 !important;
+}
+
+
+/* -------------------------------- */
+/* ESTILO DE RESULTADOS E LISTAS */
+/* -------------------------------- */
+
+.resultado {
+    margin-top: 30px;
+    padding: 25px;
+    border: 2px solid #007BFF; 
+    background-color: #E9F5FF; 
+    border-radius: 15px; 
+    text-align: left;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.2);
+}
+
+.resultado h3 {
+    color: #007BFF; 
+    border-bottom: 1px solid #B8DAFF;
+    padding-bottom: 10px;
+}
+
+.resultado strong {
+    color: #28A745; 
+    font-weight: 700;
+}
+
+/* Botões de Seleção de Ambiente (Casa/Academia) */
+.opcoes-exercicio {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px; 
+    margin-top: 20px;
+}
+
+.opcoes-exercicio button {
+    flex-grow: 1;
+    background-color: #007BFF; 
+    box-shadow: 0 4px #0056B3;
+    border-radius: 8px; 
+    padding: 10px 15px;
+}
+
+/* Itens da Rotina/Relatório */
+#rotina-exibida li {
+    background: #F0F8FF; 
+    color: #343A40;
+    margin: 10px 0;
+    padding: 15px;
+    border-left: 4px solid #28A745; 
+    border-radius: 8px; 
+    transition: transform 0.2s, background-color 0.2s;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); 
+}
+
+#rotina-exibida li:hover {
+    transform: translateX(5px); 
+    background: #EAF7FF; 
+}
+
+/* Link de demonstração do exercício */
+.demo-link {
+    color: #007BFF; 
+    text-decoration: none;
+    font-size: 0.9em;
+    margin-left: 10px;
+    font-weight: 600;
+}
+.demo-link:hover {
+    color: #28A745; 
+    text-decoration: underline;
+}
+
+/* Botões da Lista de Pacientes (Dashboard Profissional) */
+.patient-btn {
+    width: 100%;
+    margin: 5px 0;
+    background-color: #007BFF;
+    box-shadow: 0 4px #0056B3;
+    border-radius: 8px;
+    padding: 10px;
+    transition: all 0.2s;
+}
+.patient-btn:hover {
+    background-color: #0056B3;
+    transform: translateY(-1px);
+    box-shadow: 0 3px #004085;
+}
+
+.aviso {
+    color: #DC3545; 
+    font-style: italic;
+    font-size: 0.95em;
+    margin-top: 20px;
+}
+
+/* --------- */
+/* RODAPÉ */
+/* --------- */
+footer {
+    background: #E9ECEF; 
+    padding: 15px 0;
+    color: #6C757D; 
+    font-size: 0.9em;
+    margin-top: 50px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.05);
+}
+
+/* ESTILO DO CHAT DE COMUNICAÇÃO */
+.chat-container {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    height: 300px;
+    overflow-y: auto; 
+    padding: 15px;
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.message-bubble {
+    max-width: 80%;
+    padding: 10px 15px;
+    border-radius: 15px;
+    font-size: 0.95em;
+    position: relative;
+}
+
+/* Mensagem enviada por MIM (Usuário atual) */
+.msg-me {
+    align-self: flex-end;
+    background-color: #007BFF;
+    color: white;
+    border-bottom-right-radius: 2px;
+}
+
+/* Mensagem enviada pelo OUTRO (Profissional/Aluno) */
+.msg-other {
+    align-self: flex-start;
+    background-color: #E9ECEF;
+    color: #333;
+    border-bottom-left-radius: 2px;
+}
+
+.msg-info {
+    font-size: 0.75em;
+    margin-top: 5px;
+    opacity: 0.8;
+    text-align: right;
+}
+
+.chat-input-area {
+    display: flex;
+    gap: 10px;
+}
+
+.chat-input-area input {
+    flex-grow: 1;
+    border-radius: 20px;
+    padding: 10px 15px;
+}
+
+.chat-input-area button {
+    margin-top: 0;
+    width: auto;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
